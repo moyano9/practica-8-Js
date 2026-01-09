@@ -1,0 +1,74 @@
+/* Estilo simple y limpio */
+:root{
+  --panel:#f6f6f6;
+  --borde:#d9d9d9;
+  --texto:#111;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: var(--texto);
+  background: #ffffff;
+}
+
+h1{margin:0 0 12px}
+.panel{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  align-items:center;
+  padding: 14px;
+  border:1px solid var(--borde);
+  border-radius:12px;
+  background: var(--panel);
+  margin-bottom: 16px;
+}
+
+button{
+  padding:10px 12px;
+  border:1px solid var(--borde);
+  border-radius:10px;
+  background:#fff;
+  cursor:pointer;
+}
+button:hover{filter:brightness(0.98)}
+small{display:block;color:#444;margin-top:6px}
+
+#contenedor{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.elemento{
+  width: 180px;
+  border:1px solid var(--borde);
+  border-radius:14px;
+  padding: 12px;
+  background: #eaeaea; /* se sobrescribe con el color elegido */
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+
+.elemento img{
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.fila-botones{
+  display:flex;
+  gap:8px;
+}
+
+.mensaje{
+  margin-top:10px;
+  min-height:20px;
+  color:#a40000;
+  font-weight:bold;
+}

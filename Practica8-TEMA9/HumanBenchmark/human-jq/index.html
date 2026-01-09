@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Human Benchmark - Tiempo de reacción</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Human Benchmark - Tiempo de reacción</h1>
+    <p>Haz click en la zona para iniciar. No pulses antes de tiempo.</p>
+  </header>
+
+  <main id="zona" aria-live="polite">
+    <div class="card" id="card">
+      <h2 class="titulo" id="titulo">Pulsa para empezar</h2>
+      <p class="sub" id="sub">Cuando salga en rojo, pulsa lo más rápido posible.</p>
+      <p class="small" id="small">Consejo: usa el ratón/trackpad. Cada intento se reinicia automáticamente.</p>
+    </div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestión de elementos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Gestión de elementos</h1>
+
+  <div class="panel">
+    <label>
+      Color:
+      <input type="color" id="colorPicker" value="#eaeaea">
+    </label>
+
+    <button id="btnColor" type="button">Cambiar color de fondo</button>
+    <button id="btnAdd" type="button">Añadir más elementos</button>
+    <button id="btnReset" type="button">Reset</button>
+
+  </div>
+
+  <div id="contenedor" aria-live="polite"></div>
+  <div class="mensaje" id="mensaje"></div>
+
+  <!-- SCRIPTS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
